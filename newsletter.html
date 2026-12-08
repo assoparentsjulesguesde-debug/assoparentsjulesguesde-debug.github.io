@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>Newsletter – APE Jules Guesde</title>
+
+    <style>
+
+        /* STYLE GENERAL */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font: 17px/1.65 system-ui, sans-serif;
+            color: #26382e;
+            background: #f8faf8;
+        }
+
+        /* EN-TETE */
+
+        header {
+            background: white;
+            padding: 22px max(5%, calc((100% - 1120px)/2));
+            border-bottom: 1px solid #dce8df;
+        }
+
+        header strong {
+            font-size: 1.5rem;
+            color: #17633b;
+        }
+
+        header small {
+            display: block;
+            color: #52675a;
+        }
+
+        /* NAVIGATION */
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px 24px;
+            margin-top: 16px;
+        }
+
+        nav a {
+            color: #17633b;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        nav a:hover,
+        nav a[aria-current="page"] {
+            text-decoration: underline;
+        }
+
+        /* BANDEAU DE PRESENTATION */
+
+        .newsintro {
+            background: #164b30;
+            color: white;
+            padding: 36px 5%;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 4vw, 3.3rem);
+            line-height: 1.15;
+        }
+
+        h2 {
+            color: #17633b;
+        }
+
+        /* CONTENU PRINCIPAL */
+
+        main {
+            max-width: 1120px;
+            margin: auto;
+            padding: 35px 20px;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid #dce8df;
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+
+        /* FORMULAIRE GOOGLE */
+
+        iframe {
+            display: block;
+            width: 100%;
+            height: 750px;
+            border: 0;
+        }
+
+        /* BOUTONS */
+
+        .button {
+            display: inline-block;
+            background: #17633b;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .button:hover {
+            background: #164b30;
+        }
+
+        a:focus-visible {
+            outline: 3px solid #b66b00;
+            outline-offset: 4px;
+        }
+
+        /* PIED DE PAGE */
+
+        footer {
+            background: #164b30;
+            color: white;
+            padding: 28px 5%;
+            font-size: 0.9rem;
+        }
+
+        /* VERSION MOBILE */
+
+        @media (max-width: 700px) {
+
+            nav {
+                gap: 10px 16px;
+            }
+
+            .card {
+                padding: 12px;
+            }
+
+            iframe {
+                height: 850px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- EN-TETE ET MENU -->
+
+    <header>
+
+        <strong>APE Jules Guesde</strong>
+
+        <small>
+            Association des parents d’élèves · Vénissieux
+        </small>
+
+        <nav aria-label="Navigation principale">
+
+            <a href="index.html#accueil">Accueil</a>
+
+            <a href="index.html#association">Association</a>
+
+            <a href="actualites.html">Actualités</a>
+
+            <a href="agenda.html">Agenda</a>
+
+            <a href="conseils.html">Conseils d’école</a>
+
+            <a href="newsletter.html"
+               aria-current="page">Newsletter</a>
+
+            <a href="index.html#contact">Contact</a>
+
+        </nav>
+
+    </header>
+
+    <!-- PRESENTATION -->
+
+    <section class="newsintro">
+
+        <h1>Newsletter</h1>
+
+        <p>
+            Restez informés des actualités et des actions
+            de vos représentants des parents d’élèves.
+        </p>
+
+    </section>
+
+    <main>
+
+        <!-- FORMULAIRE D'INSCRIPTION -->
+
+        <section class="card">
+
+            <h2>Inscrivez-vous gratuitement</h2>
+
+            <p>
+                Recevez nos actualités directement
+                dans votre boîte mail.
+            </p>
+
+            <p>
+                Notre newsletter est actuellement
+                en phase de test.
+            </p>
+
+            <iframe
+                src="https://docs.google.com/forms/d/e/1FAIpQLSfBA-V1DaHt-CY5EmfJ3NM5DV6tXgaHgrWUrfxA0eXx4LH2dQ/viewform?embedded=true"
+                title="Formulaire d'inscription à la newsletter">
+                Chargement…
+            </iframe>
+
+        </section>
+
+        <!-- DESINSCRIPTION -->
+
+        <section class="card">
+
+            <h2>Se désinscrire</h2>
+
+            <p>
+                Vous pouvez demander votre désinscription
+                à tout moment.
+            </p>
+
+            <a class="button"
+               href="https://docs.google.com/forms/d/e/1FAIpQLSckJ7_U3pOojgaZSKSPsIbSRx7h9DyZoEVlJXYtg13NUOdbww/viewform"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                Se désinscrire
+
+            </a>
+
+        </section>
+
+        <!-- CONFIDENTIALITE -->
+
+        <section class="card">
+
+            <h2>Vos données personnelles</h2>
+
+            <p>
+                Votre adresse électronique est collectée
+                pour la gestion de votre abonnement
+                et l’envoi de notre newsletter.
+            </p>
+
+            <p>
+                Pour toute question concernant vos données,
+                contactez-nous à l’adresse suivante :
+            </p>
+
+            <a href="mailto:assoparentsjulesguesde@gmail.com">
+                assoparentsjulesguesde@gmail.com
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- PIED DE PAGE -->
+
+    <footer>
+
+        © 2026 – Parents d’élèves Jules Guesde · Vénissieux
+
+    </footer>
+
+</body>
+
+</html>
