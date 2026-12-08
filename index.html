@@ -1,5 +1,254 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>APE Jules Guesde – Vénissieux</title><style>
-*{box-sizing:border-box}body{margin:0;font:17px/1.65 system-ui,sans-serif;color:#26382e;background:#f8faf8}header{background:#fff;padding:22px max(5%,calc((100% - 1120px)/2));border-bottom:1px solid #dce8df}header strong{font-size:1.5rem;color:#17633b}header small{display:block;color:#52675a}nav{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:16px}a{color:#17633b}nav a{text-decoration:none;font-weight:600}a:hover{text-decoration:underline}a:focus-visible{outline:3px solid #b66b00;outline-offset:4px}.hero{background:#164b30;color:white;display:grid;grid-template-columns:1fr 1fr;align-items:center}.hero div{padding:clamp(25px,5vw,75px)}.hero img{width:100%;height:100%;min-height:280px;object-fit:cover}h1{font-size:clamp(2rem,4vw,3.3rem);line-height:1.15;margin:12px 0 20px}h2{color:#17633b;line-height:1.3}.button{display:inline-block;background:#fff;color:#164b30;padding:12px 20px;border-radius:8px;font-weight:700;text-decoration:none}main{max-width:1120px;margin:auto;padding:35px 20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}section{scroll-margin-top:20px}.card{background:white;border:1px solid #dce8df;border-radius:14px;padding:24px}.card h2{margin-top:0}.contact{background:#e5f1e8;border-radius:14px;padding:24px;margin-top:24px;overflow-wrap:anywhere}footer{background:#164b30;color:white;padding:28px 5%;font-size:.9rem}footer a{color:white}@media(max-width:700px){.hero{grid-template-columns:1fr}.hero img{min-height:0;height:auto}nav{gap:10px 16px}}
-</style></head><body><header><strong>APE Jules Guesde</strong><small>Association des parents d’élèves · Vénissieux</small><nav aria-label="Navigation principale"><a href="#accueil">Accueil</a><a href="#association">Association</a><a href="#actualites">Actualités</a><a href="#agenda">Agenda</a><a href="#conseils">Conseils d’école</a><a href="#contact">Contact</a></nav></header><section class="hero" id="accueil"><div><small>Bienvenue aux familles</small><h1>Ensemble, pour l’avenir de nos enfants.</h1><p>Un espace pour s’informer, échanger et participer à la vie scolaire du groupe Jules Guesde.</p><a class="button" href="#association">Découvrir notre association</a></div><img src="jg69200.jpeg" alt="Entrée de l’école Jules Guesde"></section><main><section id="association"><h2>Notre association</h2><p>Notre objectif est de favoriser le dialogue entre les familles et la communauté éducative, de relayer les informations utiles et de contribuer à la vie de l’école.</p></section><div class="grid"><section class="card" id="actualites"><h2>Actualités</h2><p>Les prochaines informations seront publiées ici.</p></section><section class="card" id="agenda"><h2>Agenda</h2><p>Les prochains événements seront annoncés dans cette rubrique.</p></section><section class="card" id="conseils"><h2>Conseils d’école</h2><p>Les comptes rendus autorisés à la publication seront disponibles ici.</p></section><section class="card" id="newsletter"><h2>Newsletter</h2><p>Le service d’inscription est en préparation.</p></section></div><section class="contact" id="contact"><h2>Contactez-nous</h2><p>Une question, une suggestion ? Écrivez-nous.</p><a href="mailto:assoparentsjulesguesde@gmail.com">assoparentsjulesguesde@gmail.com</a></section></main><footer><p>APE Jules Guesde – Vénissieux</p><p>Prototype en cours de validation. Les mentions légales et la politique de confidentialité seront complétées avant le lancement officiel.</p></footer></body></html>
-  
+<html lang="fr">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   APE Jules Guesde – Vénissieux
+  </title>
+  <style>
+   * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font: 17px/1.65 system-ui,sans-serif;
+        color: #26382e;
+        background: #f8faf8;
+      }
+      header {
+        background: #fff;
+        padding: 22px max(5%,calc((100% - 1120px)/2));
+        border-bottom: 1px solid #dce8df;
+      }
+      header strong {
+        font-size: 1.5rem;
+        color: #17633b;
+      }
+      header small {
+        display: block;
+        color: #52675a;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px 24px;
+        margin-top: 16px;
+      }
+      a {
+        color: #17633b;
+      }
+      nav a {
+        text-decoration: none;
+        font-weight: 600;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      a:focus-visible {
+        outline: 3px solid #b66b00;
+        outline-offset: 4px;
+      }
+      .hero {
+        background: #164b30;
+        color: white;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+      }
+      .hero div {
+        padding: clamp(25px,5vw,75px);
+      }
+      .hero img {
+        width: 100%;
+        height: 100%;
+        min-height: 280px;
+        object-fit: cover;
+      }
+      h1 {
+        font-size: clamp(2rem,4vw,3.3rem);
+        line-height: 1.15;
+        margin: 12px 0 20px;
+      }
+      h2 {
+        color: #17633b;
+        line-height: 1.3;
+      }
+      .button {
+        display: inline-block;
+        background: #fff;
+        color: #164b30;
+        padding: 12px 20px;
+        border-radius: 8px;
+        font-weight: 700;
+        text-decoration: none;
+      }
+      main {
+        max-width: 1120px;
+        margin: auto;
+        padding: 35px 20px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+        gap: 20px;
+      }
+      section {
+        scroll-margin-top: 20px;
+      }
+      .card {
+        background: white;
+        border: 1px solid #dce8df;
+        border-radius: 14px;
+        padding: 24px;
+      }
+      .card h2 {
+        margin-top: 0;
+      }
+      .contact {
+        background: #e5f1e8;
+        border-radius: 14px;
+        padding: 24px;
+        margin-top: 24px;
+        overflow-wrap: anywhere;
+      }
+      footer {
+        background: #164b30;
+        color: white;
+        padding: 28px 5%;
+        font-size: .9rem;
+      }
+      footer a {
+        color: white;
+      }
+      @media (max-width:700px) {
+        .hero {
+          grid-template-columns: 1fr;
+        }
+        .hero img {
+          min-height: 0;
+          height: auto;
+        }
+        nav {
+          gap: 10px 16px;
+        }
+      }
+  </style>
+ </head>
+ <body>
+  <!-- En-tête et navigation -->
+  <header>
+   <strong>
+    APE Jules Guesde
+   </strong>
+   <small>
+    Association des parents d’élèves · Vénissieux
+   </small>
+   <nav aria-label="Navigation principale">
+    <a href="#accueil">
+     Accueil
+    </a>
+    <a href="#association">
+     Association
+    </a>
+    <a href="actualites.html">
+     Actualités
+    </a>
+    <a href="#agenda">
+     Agenda
+    </a>
+    <a href="#conseils">
+     Conseils d’école
+    </a>
+    <a href="#contact">
+     Contact
+    </a>
+   </nav>
+  </header>
+  <!-- Bannière d’accueil -->
+  <section class="hero" id="accueil">
+   <div>
+    <small>
+     Bienvenue aux familles
+    </small>
+    <h1>
+     Ensemble, pour l’avenir de nos enfants.
+    </h1>
+    <p>
+     Un espace pour s’informer, échanger et participer à la vie scolaire du groupe Jules Guesde.
+    </p>
+    <a class="button" href="#association">
+     Découvrir notre association
+    </a>
+   </div>
+   <img alt="Entrée de l’école Jules Guesde" src="jg69200.jpeg"/>
+  </section>
+  <!-- Contenu principal -->
+  <main>
+   <section id="association">
+    <h2>
+     Notre association
+    </h2>
+    <p>
+     Notre objectif est de favoriser le dialogue entre les familles et la communauté éducative, de relayer les informations utiles et de contribuer à la vie de l’école.
+    </p>
+   </section>
+   <!-- Rubriques -->
+   <div class="grid">
+    <section class="card" id="actualites">
+     <h2>
+      Actualités
+     </h2>
+     <p>
+      Les prochaines informations seront publiées ici.
+     </p>
+    </section>
+    <section class="card" id="agenda">
+     <h2>
+      Agenda
+     </h2>
+     <p>
+      Les prochains événements seront annoncés dans cette rubrique.
+     </p>
+    </section>
+    <section class="card" id="conseils">
+     <h2>
+      Conseils d’école
+     </h2>
+     <p>
+      Les comptes rendus autorisés à la publication seront disponibles ici.
+     </p>
+    </section>
+    <section class="card" id="newsletter">
+     <h2>
+      Newsletter
+     </h2>
+     <p>
+      Le service d’inscription est en préparation.
+     </p>
+    </section>
+   </div>
+   <!-- Contact -->
+   <section class="contact" id="contact">
+    <h2>
+     Contactez-nous
+    </h2>
+    <p>
+     Une question, une suggestion ? Écrivez-nous.
+    </p>
+    <a href="mailto:assoparentsjulesguesde@gmail.com">
+     assoparentsjulesguesde@gmail.com
+    </a>
+   </section>
+  </main>
+  <!-- Pied de page -->
+  <footer>
+   <p>
+    APE Jules Guesde – Vénissieux
+   </p>
+   <p>
+    Prototype en cours de validation. Les mentions légales et la politique de confidentialité seront complétées avant le lancement officiel.
+   </p>
+  </footer>
+ </body>
+</html>
