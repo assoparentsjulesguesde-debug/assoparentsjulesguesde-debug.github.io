@@ -102,6 +102,26 @@
         border-radius: 14px;
         padding: 24px;
       }
+      .card-link {
+        display: block;
+        color: inherit;
+        text-decoration: none;
+        transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+      }
+      .card-link:hover, .card-link:focus-visible {
+        text-decoration: none;
+        border-color: #17633b;
+        transform: translateY(-3px);
+        box-shadow: 0 6px 16px #164b301a;
+      }
+      .card-link .arrow {
+        color: #17633b;
+        font-weight: 700;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .card-link { transition: none; }
+        .card-link:hover, .card-link:focus-visible { transform: none; }
+      }
       .card h2 {
         margin-top: 0;
       }
@@ -195,14 +215,15 @@
    </section>
    <!-- Rubriques -->
    <div class="grid">
-    <section class="card" id="actualites">
+    <a class="card card-link" id="actualites" href="actualites.html">
      <h2>
       Actualités
      </h2>
      <p>
       Les prochaines informations seront publiées ici.
      </p>
-    </section>
+     <span class="arrow">Voir les actualités →</span>
+    </a>
     <section class="card" id="agenda">
      <h2>
       Agenda
@@ -210,6 +231,8 @@
      <p>
       Les prochains événements seront annoncés dans cette rubrique.
      </p>
+    <small>Rubrique en préparation</small>
+     <!-- Activer le lien vers agenda.html lors de la publication de la page. -->
     </section>
     <section class="card" id="conseils">
      <h2>
@@ -218,6 +241,8 @@
      <p>
       Les comptes rendus autorisés à la publication seront disponibles ici.
      </p>
+    <small>Rubrique en préparation</small>
+     <!-- Activer le lien vers conseils.html lors de la publication de la page. -->
     </section>
     <section class="card" id="newsletter">
      <h2>
@@ -226,6 +251,8 @@
      <p>
       Le service d’inscription est en préparation.
      </p>
+    <small>Rubrique en préparation</small>
+     <!-- Activer le lien vers newsletter.html lors de la publication de la page. -->
     </section>
    </div>
    <!-- Contact -->
