@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Fonds et transparence – APE Jules Guesde</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font: 17px/1.65 system-ui, sans-serif;
+    color: #26382e;
+    background: #f8faf8;
+}
+
+header {
+    background: white;
+    padding: 22px max(5%, calc((100% - 1120px)/2));
+    border-bottom: 1px solid #dce8df;
+}
+
+header strong {
+    font-size: 1.5rem;
+    color: #17633b;
+}
+
+header small {
+    display: block;
+    color: #52675a;
+}
+
+header a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #17633b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.hero {
+    background: #164b30;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(26px, 4vw, 38px);
+    margin: 0 0 15px;
+}
+
+.hero p {
+    max-width: 750px;
+    margin: auto;
+}
+
+main {
+    max-width: 1120px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+h2 {
+    color: #17633b;
+}
+
+.card {
+    background: white;
+    border: 1px solid #dce8df;
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.card h2 {
+    margin-top: 0;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.finance {
+    background: #e8f3ec;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+}
+
+.finance h3 {
+    font-size: 16px;
+    color: #17633b;
+    margin: 0;
+}
+
+.amount {
+    display: block;
+    font-size: 30px;
+    font-weight: bold;
+    color: #164b30;
+    margin: 10px 0;
+}
+
+.finance small {
+    color: #52675a;
+}
+
+.balance {
+    background: #164b30;
+    color: white;
+}
+
+.balance h3,
+.balance .amount,
+.balance small {
+    color: white;
+}
+
+.button {
+    display: inline-block;
+    background: #17633b;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #164b30;
+}
+
+a:focus-visible {
+    outline: 3px solid #b66b00;
+    outline-offset: 4px;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 14px;
+    border-bottom: 1px solid #dce8df;
+    text-align: left;
+}
+
+th {
+    background: #e8f3ec;
+    color: #17633b;
+}
+
+.note {
+    font-size: 14px;
+    color: #52675a;
+}
+
+.engagement {
+    background: #e5f1e8;
+    border-radius: 14px;
+    padding: 25px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+footer {
+    background: #164b30;
+    color: white;
+    padding: 28px 5%;
+    text-align: center;
+    font-size: 14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <strong>APE Jules Guesde</strong>
+    <small>Association des parents d’élèves · Vénissieux</small>
+    <a href="index.html">← Retour à l’accueil</a>
+</header>
+
+<section class="hero">
+
+    <h1>🤝 Fonds et transparence</h1>
+
+    <p>
+        Ensemble, soutenons les projets de nos enfants
+        dans un esprit de solidarité, de confiance
+        et de transparence.
+    </p>
+
+</section>
+
+<main>
+
+<!-- APPEL AUX DONS -->
+
+<section class="card">
+
+    <h2>❤️ Soutenez notre association</h2>
+
+    <p>
+        L’association Main dans la main organise des actions
+        et des événements afin de contribuer au financement
+        de projets destinés aux enfants du groupe scolaire
+        Jules Guesde.
+    </p>
+
+    <p>
+        Chaque don, quel que soit son montant, peut contribuer
+        à faire vivre nos projets et à soutenir nos actions.
+    </p>
+
+    <p>
+        Les dons sont entièrement volontaires.
+        Pour connaître les modalités de contribution,
+        contactez notre association.
+    </p>
+
+    <a class="button"
+       href="mailto:assoparentsjulesguesde@gmail.com?subject=Don%20à%20l’association">
+        Nous contacter pour faire un don →
+    </a>
+
+</section>
+
+<!-- SITUATION FINANCIÈRE -->
+
+<section class="card">
+
+    <h2>💰 Situation financière de l’association</h2>
+
+    <p>
+        Dans une démarche de transparence, nous souhaitons
+        permettre aux familles de suivre les fonds collectés
+        et leur utilisation.
+    </p>
+
+    <div class="grid">
+
+        <div class="finance">
+            <h3>Dons collectés</h3>
+            <span class="amount">— €</span>
+            <small>En attente de publication</small>
+        </div>
+
+        <div class="finance">
+            <h3>Autres recettes</h3>
+            <span class="amount">— €</span>
+            <small>Événements et autres ressources</small>
+        </div>
+
+        <div class="finance">
+            <h3>Dépenses réalisées</h3>
+            <span class="amount">— €</span>
+            <small>Actions et projets</small>
+        </div>
+
+        <div class="finance balance">
+            <h3>Solde disponible</h3>
+            <span class="amount">— €</span>
+            <small>Fonds de l’association</small>
+        </div>
+
+    </div>
+
+    <p class="note">
+        Période comptable : à préciser.
+        <br>
+        Dernière actualisation financière :
+        en attente de validation.
+    </p>
+
+</section>
+
+<!-- PROJETS FINANCÉS -->
+
+<section class="card">
+
+    <h2>🎯 Nos projets financés</h2>
+
+    <p>
+        Retrouvez prochainement les projets soutenus
+        par l’association grâce aux dons, aux événements
+        et à la mobilisation des familles.
+    </p>
+
+    <div class="finance">
+
+        <h3>Projets à venir</h3>
+
+        <p>
+            Les informations seront publiées après
+            validation par le bureau de l’association.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- HISTORIQUE FINANCIER -->
+
+<section class="card">
+
+    <h2>📊 Historique des recettes et dépenses</h2>
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Opération</th>
+                    <th>Recette</th>
+                    <th>Dépense</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td colspan="4">
+                        Aucune donnée financière publiée
+                        pour le moment.
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <p class="note">
+        Les informations financières seront publiées
+        sous une forme synthétique, après validation
+        par le bureau et dans le respect de la
+        confidentialité des donateurs.
+    </p>
+
+</section>
+
+<!-- ENGAGEMENT -->
+
+<section class="engagement">
+
+    <h2>🌱 Notre engagement</h2>
+
+    <p>
+        Solidarité, partage, confiance et transparence.
+    </p>
+
+    <strong>
+        Tous ensemble pour faire vivre l'association
+        et contribuer au bonheur de nos enfants.
+    </strong>
+
+</section>
+
+<a class="button" href="index.html">
+    ← Retour à l’accueil
+</a>
+
+</main>
+
+<footer>
+
+    <p>APE Jules Guesde – Vénissieux</p>
+
+    <p>Association Main dans la main</p>
+
+</footer>
+
+</body>
+</html>
