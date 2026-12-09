@@ -208,6 +208,75 @@
     transform: translateY(-2px);
     box-shadow: 0 4px 10px rgba(0,0,0,0.10);
 }
+   /* BANDEAU FÊTE DE L'HIVER */
+
+.bandeau-hiver {
+    background: linear-gradient(90deg, #a31515, #c62828, #a31515);
+    color: white;
+    border-radius: 10px;
+    margin: 0 0 15px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.flocons-hiver {
+    color: white;
+    font-size: 15px;
+    line-height: 1.4;
+    letter-spacing: 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    user-select: none;
+}
+
+.defilement-hiver {
+    overflow: hidden;
+    padding: 3px 0;
+}
+
+.texte-hiver {
+    display: inline-block;
+    white-space: nowrap;
+    padding-left: 100%;
+    font-size: 16px;
+    font-weight: bold;
+    animation: defilementHiver 22s linear infinite;
+}
+
+@keyframes defilementHiver {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+.bandeau-hiver a {
+    display: block;
+    color: white;
+    text-decoration: none;
+}
+
+.bandeau-hiver:hover .texte-hiver,
+.bandeau-hiver:focus-within .texte-hiver,
+.bandeau-hiver:has(input:checked) .texte-hiver {
+    animation-play-state: paused;
+}
+
+.pause-hiver {
+    display: block;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .texte-hiver {
+        animation: none;
+        padding: 5px 10px;
+        white-space: normal;
+    }
+}
   </style>
  </head>
  <body>
@@ -249,6 +318,35 @@
     <h2>📢 À la une</h2>
 
     <div class="alaune-grid">
+     <!-- BANDEAU TEMPORAIRE FÊTE DE L'HIVER -->
+
+<div class="bandeau-hiver">
+
+    <a href="actualites.html">
+
+        <div class="flocons-hiver" aria-hidden="true">
+            ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄
+        </div>
+
+        <div class="defilement-hiver">
+            <span class="texte-hiver">
+                🎁 Fête de l’hiver – Le Vendredi 18 décembre 2026 à partir de 16h30 🎁
+            </span>
+        </div>
+
+        <div class="flocons-hiver" aria-hidden="true">
+            ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄ ❄
+        </div>
+
+    </a>
+
+    <label class="pause-hiver">
+        <input type="checkbox"> Mettre en pause
+    </label>
+
+</div>
+
+<!-- FIN DU BANDEAU TEMPORAIRE -->
 
         <a class="alaune-info" href="traduction.html">
     <h3>🌐 Traduction</h3>
