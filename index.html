@@ -153,6 +153,48 @@
           gap: 10px 16px;
         }
       }
+   .alaune {
+    background: #e8f3ec;
+    padding: 18px 25px;
+    border-bottom: 1px solid #c8dfd0;
+}
+
+.alaune h2 {
+    color: #174b35;
+    font-size: 20px;
+    margin: 0 0 12px;
+}
+
+.alaune-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.alaune-info {
+    background: white;
+    padding: 15px 20px;
+    border-radius: 10px;
+    border-left: 4px solid #23734d;
+}
+
+.alaune-info h3 {
+    color: #174b35;
+    font-size: 17px;
+    margin: 0 0 5px;
+}
+
+.alaune-info p {
+    font-size: 14px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+    .alaune-grid {
+        grid-template-columns: 1fr;
+    }
+}
   </style>
  </head>
  <body>
